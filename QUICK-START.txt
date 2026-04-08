@@ -1,0 +1,63 @@
+═══════════════════════════════════════════════════════════
+  UBagar Super Market - Premium Website
+  QUICK START GUIDE (For Pen Drive Sharing)
+═══════════════════════════════════════════════════════════
+
+📂 HOW TO SHOW THE WEBSITE:
+
+1. Plug in this pen drive to any computer
+2. Open the "ubagar-website" folder
+3. Double-click "index.html"
+4. The website will open in your browser
+5. THAT'S IT! No internet needed.
+
+═══════════════════════════════════════════════════════════
+
+✅ WHAT YOU'LL SEE:
+
+• Beautiful loading animation
+• Premium hero section with "Fresh Groceries. Trusted Quality. Everyday."
+• 6 benefit cards (Friendly Staff, Fast Service, Parking, etc.)
+• 6 product category cards with visuals
+• Customer reviews section (4.0 rating, 522 reviews)
+• Store gallery with 4 images
+• Contact section with phone: 099626 14111
+• Floating call button
+• Smooth animations throughout
+
+═══════════════════════════════════════════════════════════
+
+💡 TIPS FOR BEST EXPERIENCE:
+
+• Use Chrome or Edge browser for best results
+• Press F11 for fullscreen mode (impressive for presentations)
+• Scroll down to see all sections
+• Works on mobile too if you transfer the folder
+
+═══════════════════════════════════════════════════════════
+
+📞 BUSINESS DETAILS SHOWN:
+
+Name:    Ubagar Super Market
+Location: Urapakkam, Chennai
+Phone:   099626 14111
+Timings: 7:00 AM - 10:00 PM (All Days)
+Rating:  4.0/5 (522 Google Reviews)
+
+═══════════════════════════════════════════════════════════
+
+🎯 SPECIAL FEATURES:
+
+✓ Click "Call Now" buttons → Opens phone dialer
+✓ Smooth scroll navigation
+✓ Animated counters
+✓ Hover effects on cards
+✓ Mobile responsive design
+✓ 100% offline - works anywhere
+
+═══════════════════════════════════════════════════════════
+
+This is a PREMIUM website preview.
+Activate it to go live and reach more customers online!
+
+═══════════════════════════════════════════════════════════
